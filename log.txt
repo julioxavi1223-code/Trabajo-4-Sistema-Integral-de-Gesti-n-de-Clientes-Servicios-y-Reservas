@@ -1,0 +1,7 @@
+[2026-05-11 11:18:15] Sistema iniciado.
+[2026-05-11 11:22:05] Sistema iniciado.
+[2026-05-11 11:24:06] Cliente registrado: manuela CC 109999449
+[2026-05-11 11:29:21] Reserva creada: manuela -> Alquiler de Computador
+[2026-05-11 11:31:12] Sistema cerrado.
+[2026-05-11 16:05:52] Sistema iniciado.
+[2026-05-11 16:21:17] Sistema cerrado.
